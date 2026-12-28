@@ -4,7 +4,7 @@ An interactive virtual **Drum Kit** web app built with **HTML, CSS, and JavaScri
 
 ## Live Demo
 Play directly in your browser:  
-👉 **[Play Drum Kit Live](https://unmuktraaj.github.io/Drum-Kit/)**
+👉 **[Play Drum Kit Live](https://unmuktraaj.github.io/DrumKit-main/)**
 
 ## Features
 - **Dual Input Support:** Play using either mouse clicks/taps or your keyboard.
